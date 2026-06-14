@@ -1,0 +1,18 @@
+{
+  "name": "@missionos/agent-njinga",
+  "version": "1.0.0",
+  "description": "Njinga — Growth & Market Signals Lead. Generates content drafts for LinkedIn, Instagram, TikTok and Facebook. Always requires human review before publishing.",
+  "author": "Oppdrag <team@oppdrag.tech>",
+  "license": "UNLICENSED",
+  "private": false,
+  "keywords": ["ai-agent", "missionos", "oppdrag", "growth", "social-media", "llm"],
+  "homepage": "https://oppdrag.tech/missionos",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ForOppdrag/missionos-agent-njinga"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc" },
+  "peerDependencies": { "typescript": ">=5.0" }
+}
