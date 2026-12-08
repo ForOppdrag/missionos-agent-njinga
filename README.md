@@ -99,6 +99,14 @@ POST /api/agents/njinga/social-draft
 
 ---
 
+## Repository scope
+
+This public repository documents an agent interface in the MissionOS ecosystem. The proprietary implementation and platform runtime are not distributed here. API examples describe the platform contract, not a standalone hosted service or a verified performance benchmark.
+
+Market signals and content drafts require source verification and human approval; do not treat generated statements as verified market research.
+
+Related documentation: [Oppdrag.tech GitHub profile](https://github.com/ForOppdrag) · [Company website](https://oppdrag.tech/).
+
 ## License
 
 `UNLICENSED` — Implementation is proprietary to [Oppdrag](https://oppdrag.tech).  
